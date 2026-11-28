@@ -1,0 +1,7 @@
+- insert:
+    - id: timeline-experimental
+      name: '@deepseek-ai/dsh-timeline'
+      config:
+        reportsEnabled: true
+        reminderIterations: 2
+        language: chat

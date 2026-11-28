@@ -1,0 +1,10 @@
+version: 1
+scenario: cordis-inspect-timeout
+profile: headless
+composition: cordis-inspect-timeout
+recording: authored
+header:
+  class: advanced
+  pin: false
+  systemPromptSource: cordis-inspect-jsdoc
+  toolSchemasSource: cordis-inspect-jsdoc

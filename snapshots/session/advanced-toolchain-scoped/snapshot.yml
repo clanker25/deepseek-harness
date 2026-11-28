@@ -1,0 +1,11 @@
+version: 2
+scenario: advanced-toolchain-scoped
+profile: headless
+composition: advanced-toolchain
+recording: authored
+header:
+  class: native-ptc-native-scoped
+  pin: true
+  changes: 1
+  promptChanges: 2
+  childSystemPrompts: [1, 2]
