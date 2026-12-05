@@ -1,0 +1,29 @@
+# Preserve the explicitly selected pre-desktop recorded compositions.
+# New SDK default-context scenarios do not apply this patch.
+
+- id: present
+  disabled: true
+
+- id: tool-ask-user
+  disabled: true
+
+- id: tool-schedule
+  disabled: false
+
+- id: file-reference-local
+  disabled: true
+
+- id: deliverable-file-references
+  disabled: true
+
+- id: time-context
+  disabled: false
+
+- id: tool-plugin-manager
+  disabled: false
+
+- id: tool-document
+  disabled: false
+
+- id: tool-cordis
+  disabled: true

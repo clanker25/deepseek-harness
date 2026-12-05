@@ -1,0 +1,13 @@
+version: 1
+scenario: cua-ptc
+profile: headless
+composition: cua-ptc
+recording: authored
+header:
+  class: cua-ptc
+  pin: false
+  toolSchemasSource: ptc-turn
+replay:
+  override: false
+platform: posix
+permission: danger-full-access

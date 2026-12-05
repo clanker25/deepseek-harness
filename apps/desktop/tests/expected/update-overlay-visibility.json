@@ -1,0 +1,5 @@
+[
+  { "initiallyVisible": true, "childWindows": 1, "controlKeepsFocus": true, "viewsReleased": true, "input": { "revision": 2, "blocked": true } },
+  { "initiallyVisible": true, "childWindows": 1, "controlKeepsFocus": true, "viewsReleased": false, "input": { "revision": 2, "blocked": false } },
+  { "parentDestroyed": false, "overlayDestroyed": true }
+]

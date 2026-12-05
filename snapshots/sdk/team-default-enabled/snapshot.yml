@@ -1,0 +1,10 @@
+version: 2
+scenario: team-default-enabled
+profile: sdk
+composition: sdk-team-default-enabled
+recording: authored
+header:
+  class: sdk-team-default-enabled
+  pin: false
+  childSystemPrompts: [1]
+  childToolSchemas: [1]
